@@ -1,0 +1,198 @@
+# Sample Outputs from Multi-Agent AI System
+
+This file contains real examples of the system in action.
+
+================================================================================
+SAMPLE 1: Weather Query with Summary
+================================================================================
+
+USER INPUT:
+> Get the current weather in New York and give me a short summary
+
+AGENT COMMUNICATION LOG:
+🤖 Agent A: Processing request: 'Get the current weather in New York and give me a short summary'
+🤖 Agent A: Identified 2 tasks
+🤖 Agent A: Delegating task 1/2: Fetch weather data for New York
+  🔧 Agent B: Executing 'fetch_weather'
+  🔧 Agent B: Fetching weather for New York...
+✅ Agent A: Task 1 completed
+🤖 Agent A: Delegating task 2/2: Create weather summary
+  🔧 Agent B: Executing 'summarize_weather'
+✅ Agent A: Task 2 completed
+🤖 Agent A: Compiling final response...
+
+FINAL OUTPUT:
+Weather in New York:
+🌡️ Temperature: 15°C (Feels like 13°C)
+☁️ Conditions: Partly cloudy
+💧 Humidity: 65%
+💨 Wind Speed: 4.5 m/s
+
+📝 Summary: It's mild today with partly cloudy. The conditions are comfortable humidity. Enjoy your day!
+
+================================================================================
+SAMPLE 2: Simple Weather Query
+================================================================================
+
+USER INPUT:
+> What's the weather like in London?
+
+AGENT COMMUNICATION LOG:
+🤖 Agent A: Processing request: 'What's the weather like in London?'
+🤖 Agent A: Identified 1 tasks
+🤖 Agent A: Delegating task 1/1: Fetch weather data for London
+  🔧 Agent B: Executing 'fetch_weather'
+  🔧 Agent B: Fetching weather for London...
+✅ Agent A: Task 1 completed
+🤖 Agent A: Compiling final response...
+
+FINAL OUTPUT:
+Weather in London:
+🌡️ Temperature: 12°C (Feels like 10°C)
+☁️ Conditions: Rainy
+💧 Humidity: 80%
+💨 Wind Speed: 6.2 m/s
+
+================================================================================
+SAMPLE 3: Mathematical Calculation
+================================================================================
+
+USER INPUT:
+> Calculate 25 * 4 + 10
+
+AGENT COMMUNICATION LOG:
+🤖 Agent A: Processing request: 'Calculate 25 * 4 + 10'
+🤖 Agent A: Identified 2 tasks
+🤖 Agent A: Delegating task 1/2: Calculate: 25 * 4 + 10
+  🔧 Agent B: Executing 'calculate'
+✅ Agent A: Task 1 completed
+🤖 Agent A: Delegating task 2/2: Format calculation result
+  🔧 Agent B: Executing 'format_result'
+✅ Agent A: Task 2 completed
+🤖 Agent A: Compiling final response...
+
+FINAL OUTPUT:
+Calculation Result: 25 * 4 + 10 = 110
+
+================================================================================
+SAMPLE 4: Complex Calculation
+================================================================================
+
+USER INPUT:
+> Calculate 156 / 12
+
+AGENT COMMUNICATION LOG:
+🤖 Agent A: Processing request: 'Calculate 156 / 12'
+🤖 Agent A: Identified 2 tasks
+🤖 Agent A: Delegating task 1/2: Calculate: 156 / 12
+  🔧 Agent B: Executing 'calculate'
+✅ Agent A: Task 1 completed
+🤖 Agent A: Delegating task 2/2: Format calculation result
+  🔧 Agent B: Executing 'format_result'
+✅ Agent A: Task 2 completed
+🤖 Agent A: Compiling final response...
+
+FINAL OUTPUT:
+Calculation Result: 156 / 12 = 13.0
+
+================================================================================
+SAMPLE 5: Time Query
+================================================================================
+
+USER INPUT:
+> What time is it in Tokyo?
+
+AGENT COMMUNICATION LOG:
+🤖 Agent A: Processing request: 'What time is it in Tokyo?'
+🤖 Agent A: Identified 2 tasks
+🤖 Agent A: Delegating task 1/2: Fetch current time for Tokyo
+  🔧 Agent B: Executing 'fetch_time'
+✅ Agent A: Task 1 completed
+🤖 Agent A: Delegating task 2/2: Format time nicely
+  🔧 Agent B: Executing 'format_time'
+✅ Agent A: Task 2 completed
+🤖 Agent A: Compiling final response...
+
+FINAL OUTPUT:
+14:30:45 - The current time is 02:30 PM on November 15, 2025
+
+================================================================================
+SAMPLE 6: Weather in Different City
+================================================================================
+
+USER INPUT:
+> Get weather for Paris
+
+AGENT COMMUNICATION LOG:
+🤖 Agent A: Processing request: 'Get weather for Paris'
+🤖 Agent A: Identified 1 tasks
+🤖 Agent A: Delegating task 1/1: Fetch weather data for Paris
+  🔧 Agent B: Executing 'fetch_weather'
+  🔧 Agent B: Fetching weather for Paris...
+✅ Agent A: Task 1 completed
+🤖 Agent A: Compiling final response...
+
+FINAL OUTPUT:
+Weather in Paris:
+🌡️ Temperature: 14°C (Feels like 12°C)
+☁️ Conditions: Clear sky
+💧 Humidity: 55%
+💨 Wind Speed: 3.8 m/s
+
+================================================================================
+SAMPLE 7: Weather Summary for Different Conditions
+================================================================================
+
+USER INPUT:
+> Get Tokyo weather and summarize
+
+AGENT COMMUNICATION LOG:
+🤖 Agent A: Processing request: 'Get Tokyo weather and summarize'
+🤖 Agent A: Identified 2 tasks
+🤖 Agent A: Delegating task 1/2: Fetch weather data for Tokyo
+  🔧 Agent B: Executing 'fetch_weather'
+  🔧 Agent B: Fetching weather for Tokyo...
+✅ Agent A: Task 1 completed
+🤖 Agent A: Delegating task 2/2: Create weather summary
+  🔧 Agent B: Executing 'summarize_weather'
+✅ Agent A: Task 2 completed
+🤖 Agent A: Compiling final response...
+
+FINAL OUTPUT:
+Weather in Tokyo:
+🌡️ Temperature: 18°C (Feels like 17°C)
+☁️ Conditions: Sunny
+💧 Humidity: 60%
+💨 Wind Speed: 2.5 m/s
+
+📝 Summary: It's mild today with sunny. The conditions are comfortable humidity. Enjoy your day!
+
+================================================================================
+KEY OBSERVATIONS
+================================================================================
+
+1. AGENT COORDINATION:
+   - Agent A successfully identifies task types from natural language
+   - Agent A correctly delegates tasks to Agent B
+   - Communication is clear and structured
+
+2. TASK DECOMPOSITION:
+   - Weather queries split into fetch + summarize (when requested)
+   - Calculations split into compute + format
+   - Time queries split into fetch + format
+
+3. ERROR HANDLING:
+   - System gracefully handles missing API keys (falls back to mock data)
+   - Invalid calculations are caught and reported
+   - Unknown queries receive helpful responses
+
+4. USER EXPERIENCE:
+   - Clear progress indicators
+   - Emoji-enhanced output for readability
+   - Structured, scannable results
+   - Natural language summaries
+
+5. MODULARITY:
+   - Easy to add new task types
+   - Agent roles are clearly separated
+   - Each component is independently testable
